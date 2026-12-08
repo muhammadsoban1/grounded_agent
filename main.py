@@ -26,7 +26,12 @@ def print_banner():
     AIRDESK: AUTONOMOUS GROUNDED HELP-DESK AGENT
     Air University Islamabad | Dept of Computer Science | Agentic AI (7A)
 ================================================================================
-    
+    Features:
+    [1] ReAct Reasoning Engine (Thought -> Action -> Observation)
+    [2] Agentic RAG Pipeline (Query Rewriting, Citations, 'Not Found' Fallback)
+    [3] Validated Tools (Pydantic Schemas, Financial Math, Hard Case Reasoning)
+    [4] Human-in-the-Loop Protection (Side-Effect Gating & Timeout Watchdogs)
+    [5] Prompt Injection Defense (Archival Policy Test Pattern Neutralization)
 ================================================================================
 """)
 
