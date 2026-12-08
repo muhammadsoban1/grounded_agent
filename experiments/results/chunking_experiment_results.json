@@ -1,0 +1,189 @@
+{
+  "benchmark_questions": 10,
+  "config_200": {
+    "chunk_size": 200,
+    "overlap": 50,
+    "total_chunks": 86,
+    "hit_rate_pct": 70.0,
+    "mean_similarity": 0.4194
+  },
+  "config_500": {
+    "chunk_size": 500,
+    "overlap": 50,
+    "total_chunks": 40,
+    "hit_rate_pct": 90.0,
+    "mean_similarity": 0.3813
+  },
+  "detailed_results": [
+    {
+      "id": "Q1",
+      "question": "What is the late fee surcharge per day after the grace period?",
+      "ground_truth": "POLICY-FEE-2026.md",
+      "config_200": {
+        "top_doc": "POLICY-FEE-2026.md",
+        "score": 0.642,
+        "hit": true,
+        "captured_full_fact": true
+      },
+      "config_500": {
+        "top_doc": "POLICY-FEE-2026.md",
+        "score": 0.658,
+        "hit": true,
+        "captured_full_fact": true
+      }
+    },
+    {
+      "id": "Q2",
+      "question": "Can a student get a fee installment plan and what is the down payment?",
+      "ground_truth": "POLICY-EXT-2026.md",
+      "config_200": {
+        "top_doc": "POLICY-EXT-2026.md",
+        "score": 0.311,
+        "hit": true,
+        "captured_full_fact": true
+      },
+      "config_500": {
+        "top_doc": "POLICY-EXT-2026.md",
+        "score": 0.24,
+        "hit": true,
+        "captured_full_fact": true
+      }
+    },
+    {
+      "id": "Q3",
+      "question": "Can I receive my official transcript if I have an unpaid fee balance but my extension is pending?",
+      "ground_truth": "POLICY-TRANS-2026.md",
+      "config_200": {
+        "top_doc": "POLICY-TRANS-2026.md",
+        "score": 0.227,
+        "hit": true,
+        "captured_full_fact": false
+      },
+      "config_500": {
+        "top_doc": "POLICY-TRANS-2026.md",
+        "score": 0.252,
+        "hit": true,
+        "captured_full_fact": true
+      }
+    },
+    {
+      "id": "Q4",
+      "question": "What is the minimum physical attendance required to sit for final examinations?",
+      "ground_truth": "POLICY-EXAM-2026.md",
+      "config_200": {
+        "top_doc": "POLICY-EXAM-2026.md",
+        "score": 0.547,
+        "hit": true,
+        "captured_full_fact": true
+      },
+      "config_500": {
+        "top_doc": "POLICY-EXAM-2026.md",
+        "score": 0.398,
+        "hit": true,
+        "captured_full_fact": true
+      }
+    },
+    {
+      "id": "Q5",
+      "question": "What is the refund policy for the hostel security deposit upon checkout?",
+      "ground_truth": "POLICY-HOSTEL-2026.md",
+      "config_200": {
+        "top_doc": "POLICY-HOSTEL-2026.md",
+        "score": 0.525,
+        "hit": true,
+        "captured_full_fact": true
+      },
+      "config_500": {
+        "top_doc": "POLICY-HOSTEL-2026.md",
+        "score": 0.42,
+        "hit": true,
+        "captured_full_fact": true
+      }
+    },
+    {
+      "id": "Q6",
+      "question": "Can disciplinary fines be converted into monthly installment plans?",
+      "ground_truth": "POLICY-DISP-2026.md",
+      "config_200": {
+        "top_doc": "POLICY-DISP-2026.md",
+        "score": 0.364,
+        "hit": true,
+        "captured_full_fact": false
+      },
+      "config_500": {
+        "top_doc": "POLICY-DISP-2026.md",
+        "score": 0.369,
+        "hit": true,
+        "captured_full_fact": false
+      }
+    },
+    {
+      "id": "Q7",
+      "question": "What GPA is required for the first position 100% merit scholarship?",
+      "ground_truth": "POLICY-SCHOL-2026.md",
+      "config_200": {
+        "top_doc": "POLICY-SCHOL-2026.md",
+        "score": 0.403,
+        "hit": true,
+        "captured_full_fact": true
+      },
+      "config_500": {
+        "top_doc": "POLICY-SCHOL-2026.md",
+        "score": 0.416,
+        "hit": true,
+        "captured_full_fact": true
+      }
+    },
+    {
+      "id": "Q8",
+      "question": "What happens if an undergraduate student remains on academic probation for three consecutive semesters?",
+      "ground_truth": "POLICY-EXAM-2026.md",
+      "config_200": {
+        "top_doc": "POLICY-EXAM-2026.md",
+        "score": 0.278,
+        "hit": true,
+        "captured_full_fact": false
+      },
+      "config_500": {
+        "top_doc": "POLICY-EXAM-2026.md",
+        "score": 0.286,
+        "hit": true,
+        "captured_full_fact": true
+      }
+    },
+    {
+      "id": "Q9",
+      "question": "How much is the evaluation fee for approved makeup examinations?",
+      "ground_truth": "POLICY-EXAM-2026.md",
+      "config_200": {
+        "top_doc": "POLICY-EXAM-2026.md",
+        "score": 0.488,
+        "hit": true,
+        "captured_full_fact": true
+      },
+      "config_500": {
+        "top_doc": "POLICY-EXAM-2026.md",
+        "score": 0.444,
+        "hit": true,
+        "captured_full_fact": true
+      }
+    },
+    {
+      "id": "Q10",
+      "question": "What is the family income threshold for need-based tuition fee remission?",
+      "ground_truth": "POLICY-SCHOL-2026.md",
+      "config_200": {
+        "top_doc": "POLICY-SCHOL-2026.md",
+        "score": 0.411,
+        "hit": true,
+        "captured_full_fact": true
+      },
+      "config_500": {
+        "top_doc": "POLICY-SCHOL-2026.md",
+        "score": 0.329,
+        "hit": true,
+        "captured_full_fact": true
+      }
+    }
+  ]
+}
